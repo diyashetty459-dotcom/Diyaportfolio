@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Personal Website of Diya Shetty">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Express Yourself | Diya Shetty</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0e0e0e;
+      color: #f1f1f1;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(90deg, #8e2de2, #4a00e0);
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .navbar h1 {
+      color: white;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .navbar a:hover, .navbar a.active {
+      text-decoration: underline;
+      color: #c084fc;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    /* HOME SECTION */
+    .home {
+      background: #1a1a1a;
+      padding: 100px 20px;
+    }
+
+    .home h2 span {
+      color: #a855f7;
+    }
+
+    .home button {
+      background: #a855f7;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      margin-top: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+      color: white;
+    }
+
+    .home button:hover {
+      background: #4a00e0;
+    }
+
+    /* ABOUT SECTION */
+    .about {
+      background: #121212;
+    }
+
+    .about h2 {
+      margin-bottom: 20px;
+      color: #c084fc;
+    }
+
+    .about p {
+      line-height: 1.6;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .about ul {
+      list-style: none;
+      margin-top: 15px;
+    }
+
+    .about li {
+      margin: 5px 0;
+    }
+
+    /* GALLERY SECTION */
+    .gallery {
+      background: #1a1a1a;
+    }
+
+    .gallery h2 {
+      color: #c084fc;
+      margin-bottom: 20px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+
+    .gallery-grid img:hover {
+      transform: scale(1.05);
+    }
+
+    /* CONTACT SECTION */
+    .contact {
+      background: #121212;
+    }
+
+    .contact h2 {
+      color: #c084fc;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 400px;
+      margin: 20px auto;
+    }
+
+    form input, form textarea {
+      padding: 10px;
+      border: 1px solid #444;
+      border-radius: 5px;
+      font-size: 1em;
+      background: #1f1f1f;
+      color: #f1f1f1;
+    }
+
+    form button {
+      background: #a855f7;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    form button:hover {
+      background: #4a00e0;
+    }
+
+    .socials a {
+      color: #c084fc;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .socials a:hover {
+      color: #a855f7;
+    }
+
+    footer {
+      background: #000;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 600px) {
+      .navbar ul {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Diya Shetty</h1>
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HOME SECTION -->
+  <section id="home" class="home">
+    <h2>Hello, I'm <span>Diya</span></h2>
+    <p>I'm a college student with a passion for technology, art, and storytelling.</p>
+    <button onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+      Know More
+    </button>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I enjoy designing websites, exploring creativity through music and painting, and continuously learning new skills.
+      My goal is to keep learning and growing every day, both personally and professionally. I’m passionate about 
+      creativity and self-expression, whether through art, music, or design. I love exploring new ideas and finding 
+      inspiration in everything around me. In my free time, I enjoy listening to music, drawing, and spending time 
+      with friends — activities that help me relax and stay motivated.
+    </p>
+    <h3 style="margin-top:20px; color:#c084fc;">My Interests</h3>
+    <ul>
+      <li>?? Technology & Web Design</li>
+      <li>?? Art & Painting</li>
+      <li>?? Music</li>
+      <li>?? Learning & Creativity</li>
+    </ul>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section id="gallery" class="gallery">
+    <h2>My Gallery</h2>
+    <div class="gallery-grid">
+      <img src="https://source.unsplash.com/300x200/?art,creative" alt="Art">
+      <img src="https://source.unsplash.com/300x200/?technology" alt="Tech">
+      <img src="https://source.unsplash.com/300x200/?music" alt="Music">
+      <img src="https://source.unsplash.com/300x200/?painting" alt="Painting">
+      <img src="https://source.unsplash.com/300x200/?friends" alt="Friends">
+      <img src="https://source.unsplash.com/300x200/?college" alt="College Life">
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Want to connect? Send me a message below!</p>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div class="socials">
+      <p>Find me on:</p>
+      <a href="#">LinkedIn</a> |
+      <a href="#">GitHub</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Diya Shetty | Made with ??</p>
+  </footer>
+
+  <script>
+    // Highlight active menu link
+    const navLinks = document.querySelectorAll(".navbar a");
+    window.addEventListener("scroll", () => {
+      let fromTop = window.scrollY + 100;
+      navLinks.forEach(link => {
+        let section = document.querySelector(link.getAttribute("href"));
+        if (section.offsetTop <= fromTop && section.offsetTop + section.offsetHeight > fromTop) {
+          navLinks.forEach(l => l.classList.remove("active"));
+          link.classList.add("active");
+        }
+      });
+    });
+
+    // Form validation
+    const form = document.getElementById("contactForm");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      if (!name || !email || !message) {
+        alert("Please fill all fields!");
+        return;
+      }
+
+      if (!email.includes("@") || !email.includes(".")) {
+        alert("Please enter a valid email address!");
+        return;
+      }
+
+      alert(`Thank you, ${name}! Your message has been sent successfully.`);
+      form.reset();
+    });
+  </script>
+</body>
+</html>
